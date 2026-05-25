@@ -1,0 +1,251 @@
+{
+  "version": "1.1.0",
+  "lastUpdated": "2024-01-01",
+  "sync": {
+    "registryUrl": "https://raw.githubusercontent.com/Neural-Net-Ninja/RemindMeow-Assets/main/registry.json",
+    "baseAssetUrl": "https://raw.githubusercontent.com/Neural-Net-Ninja/RemindMeow-Assets/main/",
+    "checkIntervalHours": 24,
+    "enabled": true
+  },
+  "characters": [
+    {
+      "id": "duck_water",
+      "name": "Duck",
+      "displayName": "Hydration Duck",
+      "emoji": "🦆",
+      "description": "A cheerful duck holding a glass of water",
+      "useCases": ["hydration", "water", "drink"],
+      "tags": ["water", "hydration", "duck", "cute"],
+      "colors": {
+        "primary": "#FFD93D",
+        "secondary": "#FF6B35",
+        "accent": "#B8C5E8"
+      },
+      "files": {
+        "svg": "svg/duck_water.svg",
+        "png512": "png/duck_water_512.png",
+        "png256": "png/duck_water_256.png"
+      },
+      "defaultMessage": "Time to hydrate! Drink some water! 💧",
+      "animation": {
+        "entrance": "bounce",
+        "idle": "waddle",
+        "exit": "slide_right"
+      },
+      "mood": "cheerful"
+    },
+    {
+      "id": "cat_stretch",
+      "name": "Cat",
+      "displayName": "Stretch Cat",
+      "emoji": "🐱",
+      "description": "A relaxed cat in a stretching pose",
+      "useCases": ["stretch", "exercise", "break", "yoga"],
+      "tags": ["stretch", "cat", "relax", "break"],
+      "colors": {
+        "primary": "#FF8C42",
+        "secondary": "#FFB088",
+        "accent": "#FFD700"
+      },
+      "files": {
+        "svg": "svg/cat_stretch.svg",
+        "png512": "png/cat_stretch_512.png",
+        "png256": "png/cat_stretch_256.png"
+      },
+      "defaultMessage": "Take a break and stretch! 🧘",
+      "animation": {
+        "entrance": "fade_scale",
+        "idle": "breathe",
+        "exit": "fade_out"
+      },
+      "mood": "relaxed"
+    },
+    {
+      "id": "dog_walk",
+      "name": "Dog",
+      "displayName": "Walk Dog",
+      "emoji": "🐶",
+      "description": "An excited dog holding a leash",
+      "useCases": ["walk", "exercise", "outdoor", "pet"],
+      "tags": ["walk", "dog", "exercise", "outdoor"],
+      "colors": {
+        "primary": "#D4A574",
+        "secondary": "#C49464",
+        "accent": "#FF6B35"
+      },
+      "files": {
+        "svg": "svg/dog_walk.svg",
+        "png512": "png/dog_walk_512.png",
+        "png256": "png/dog_walk_256.png"
+      },
+      "defaultMessage": "Time for a walk! 🚶",
+      "animation": {
+        "entrance": "slide_left",
+        "idle": "wag_tail",
+        "exit": "bounce_out"
+      },
+      "mood": "excited"
+    }
+  ],
+  "sceneAssets": [
+    {
+      "id": "parachute_animated",
+      "name": "Parachute",
+      "displayName": "Parachute Drop",
+      "description": "An animated parachute object for gentle reminder drops.",
+      "useCases": ["stretch", "break", "wellness", "soft reminder"],
+      "tags": ["parachute", "animated", "floating", "gentle"],
+      "files": {
+        "svg": "svg/parachute.svg"
+      },
+      "defaultMessage": "Stretch break",
+      "motion": "drop",
+      "category": "air"
+    },
+    {
+      "id": "monoplane_animated",
+      "name": "Monoplane",
+      "displayName": "Monoplane Flyby",
+      "description": "An animated airplane for meeting reminders and urgent flybys.",
+      "useCases": ["meeting", "calendar", "deadline", "urgent"],
+      "tags": ["airplane", "animated", "flyby", "banner"],
+      "files": {
+        "svg": "svg/Loading 51 _ Monoplane.svg"
+      },
+      "defaultMessage": "Meeting in 5 min",
+      "motion": "flyby",
+      "category": "air"
+    },
+    {
+      "id": "red_plane_animated",
+      "name": "Red Plane",
+      "displayName": "Red Plane",
+      "description": "A bold animated plane for high-visibility reminders.",
+      "useCases": ["meeting", "focus", "calendar", "deadline"],
+      "tags": ["plane", "red", "animated", "fast"],
+      "files": {
+        "svg": "svg/Red Plane.svg"
+      },
+      "defaultMessage": "Heads up",
+      "motion": "flyby",
+      "category": "air"
+    },
+    {
+      "id": "hot_air_balloon_animated",
+      "name": "Hot Air Balloon",
+      "displayName": "Hot Air Balloon",
+      "description": "A floating hot air balloon for calm, spacious reminders.",
+      "useCases": ["planning", "daily review", "calm reminder"],
+      "tags": ["balloon", "animated", "floating", "calm"],
+      "files": {
+        "svg": "svg/hot air balloon_floating.svg"
+      },
+      "defaultMessage": "Plan your day",
+      "motion": "float",
+      "category": "air"
+    },
+    {
+      "id": "balloons_animated",
+      "name": "Balloons",
+      "displayName": "Balloons Flying Up",
+      "description": "Animated balloons for celebrations, wins, and uplifting reminders.",
+      "useCases": ["celebration", "habit streak", "motivation"],
+      "tags": ["balloons", "animated", "celebration", "uplifting"],
+      "files": {
+        "svg": "svg/Ballons flying up.svg"
+      },
+      "defaultMessage": "Nice work",
+      "motion": "float_up",
+      "category": "celebration"
+    },
+    {
+      "id": "dog_walking_animated",
+      "name": "Dog Walking",
+      "displayName": "Dog Walking",
+      "description": "An animated walking dog for movement and outdoor reminders.",
+      "useCases": ["walk", "exercise", "pet", "outdoor"],
+      "tags": ["dog", "animated", "walking", "exercise"],
+      "files": {
+        "svg": "svg/Dog walking.svg"
+      },
+      "defaultMessage": "Time for a walk",
+      "motion": "walk",
+      "category": "animal"
+    },
+    {
+      "id": "reindeer_run_animated",
+      "name": "Reindeer",
+      "displayName": "Reindeer on the Run",
+      "description": "A running reindeer for energetic task reminders.",
+      "useCases": ["quick task", "energy", "movement"],
+      "tags": ["reindeer", "animated", "running", "energy"],
+      "files": {
+        "svg": "svg/Reindeer on the run.svg"
+      },
+      "defaultMessage": "Let's move",
+      "motion": "run",
+      "category": "animal"
+    },
+    {
+      "id": "peacock_animated",
+      "name": "Peacock",
+      "displayName": "Peacock",
+      "description": "A decorative animated peacock for beautiful, standout reminders.",
+      "useCases": ["creative break", "mindful pause", "special reminder"],
+      "tags": ["peacock", "animated", "beautiful", "nature"],
+      "files": {
+        "svg": "svg/Peacock The Beauty of Nature.svg"
+      },
+      "defaultMessage": "Take a mindful pause",
+      "motion": "display",
+      "category": "animal"
+    },
+    {
+      "id": "red_car_animated",
+      "name": "Red Car",
+      "displayName": "Red Car",
+      "description": "An animated red car for errands, pickups, and travel reminders.",
+      "useCases": ["errand", "pickup", "travel", "appointment"],
+      "tags": ["car", "animated", "travel", "errand"],
+      "files": {
+        "svg": "svg/Red Car.svg"
+      },
+      "defaultMessage": "Time to leave",
+      "motion": "drive",
+      "category": "vehicle"
+    }
+  ],
+  "categories": [
+    {
+      "id": "health",
+      "name": "Health",
+      "description": "Reminders for physical wellbeing",
+      "characters": ["duck_water", "cat_stretch", "dog_walk"]
+    },
+    {
+      "id": "productivity",
+      "name": "Productivity",
+      "description": "Work and focus reminders",
+      "characters": ["cat_stretch"]
+    },
+    {
+      "id": "fun",
+      "name": "Fun",
+      "description": "Light-hearted reminders",
+      "characters": ["duck_water", "dog_walk"]
+    }
+  ],
+  "formats": {
+    "supported": ["svg", "png", "webp", "lottie"],
+    "preferred": "svg",
+    "fallback": "png"
+  },
+  "community": {
+    "enabled": true,
+    "uploadEndpoint": "https://api.remindmeow.app/community/upload",
+    "browseEndpoint": "https://api.remindmeow.app/community/assets",
+    "maxUploadSizeMb": 5,
+    "allowedFormats": ["svg", "lottie"],
+    "requireApproval": true
+  }
+}
